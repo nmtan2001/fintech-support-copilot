@@ -99,7 +99,7 @@ def metrics():
 def capabilities():
     return {"lookup_intents": sorted(SUPPORTED_INTENTS),
             "reference_examples": ["TX-CARD-001", "TX-TRF-001", "CARD-001"],
-            "synthetic_only": True, "read_only": True,
+            "synthetic_only": True, "demo_data": "synthetic", "read_only": True,
             "generation_available": bool(get_secret("ZAI_API_KEY", root=ROOT)),
             "conversation_available": True, "generation_provider": "zai",
             "handbook_backend": os.environ.get("HANDBOOK_BACKEND", "lexical")}

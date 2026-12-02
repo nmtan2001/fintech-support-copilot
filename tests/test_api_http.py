@@ -95,6 +95,7 @@ def test_capabilities(client):
     body = response.json()
     assert "declined_card_payment" in body["lookup_intents"]
     assert body["synthetic_only"] is True
+    assert body["demo_data"] == "synthetic"
 
 
 def test_nvidia_is_disabled_even_with_credentials(client, monkeypatch):
